@@ -19,8 +19,6 @@ class FirstViewController: UIViewController {
         let overrides: GlamAROverrides
     }
 
-    private let defaultSkinAnalysisAppId = "38eec760-b8e2-4ef9-9dd1-67a89a678ff5"
-
     private let modeControl = UISegmentedControl(items: ["VTO", "Skin Analysis"])
     private let vtoFieldsStack = UIStackView()
     private let skinAnalysisFieldsStack = UIStackView()
@@ -95,8 +93,7 @@ class FirstViewController: UIViewController {
         configureTextField(skinAnalysisAccessKeyField, placeholder: "Skin Analysis access key")
         configureTextField(skinAnalysisAppIdField, placeholder: "Skin Analysis app id")
 
-        // Access keys are intentionally not pre-filled; enter your own GlamAR access key when running the example.
-        skinAnalysisAppIdField.text = defaultSkinAnalysisAppId
+        // Access keys and app IDs are intentionally not pre-filled; enter your own when running the example.
 
         configureFieldStack(vtoFieldsStack, arrangedSubviews: [
             makeFieldStack(title: "VTO Access Key", textField: vtoAccessKeyField)
